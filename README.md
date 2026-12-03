@@ -1,6 +1,3 @@
-hello!
-
-this is the work of Kristelle and Elia for CSC173 Fine Tuning CNN activity. Enjoyyyyy!
 # Fine-Tuning a Pretrained CNN (MobileNetV2) on TensorFlow Flowers
 
 **Course:** CSC173 — Deep Learning / Computer Vision Group Activity  
