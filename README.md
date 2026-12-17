@@ -2,7 +2,7 @@
 
 | Course | Student | Semester |
 | --- | --- | --- |
-| `[Course Name]` | `[Student Name]` | `[Semester]` |
+| `CSC173 - Intelligent Systems` | `Elia Fel P. Bado` | `1st Semester A.Y. 2026-2027` |
 
 ## Contents
 
