@@ -12,4 +12,4 @@
   - [`03/`](activities/03/): Activity 03 files.
   - [`05/`](activities/05/): Activity 05 materials and 2-person group project.
 - [`midterm/`](midterm/): Midterm group project information and files.
-- [`final-project/`](final-project/): Final project documentation, Colab notebook, test images, and demo video link.
+- [`final-project/`](final-project/): Final project documentation, Colab notebook, progress report, and demo video link.
