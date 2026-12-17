@@ -1,4 +1,6 @@
-# Coursework Portfolio
+# CSC173 Coursework Portfolio
+
+> **Note:** This is the **consolidated repository** for all coursework, activities, and projects for **CSC173 - Intelligent Systems**. Previously separate activity repositories have been imported here using `git subtree` to preserve their original commit histories and timestamps.
 
 | Course | Student | Semester |
 | --- | --- | --- |
@@ -6,9 +8,8 @@
 
 ## Contents
 
-- [`activities/`](activities/): Coursework activities, organized by activity number.
+- [`activities/`](activities/): Consolidated coursework activities, organized by activity number.
   - [`03/`](activities/03/): Activity 03 files.
-  - [`05/`](activities/05/): Activity 05 materials and midterm project reference.
-- [`midterm/`](midterm/): Midterm group project information.
-- [`final-project/`](final-project/): Final project documentation, notebook, and test images.
-
+  - [`05/`](activities/05/): Activity 05 materials and 2-person group project.
+- [`midterm/`](midterm/): Midterm group project information and files.
+- [`final-project/`](final-project/): Final project documentation, Colab notebook, test images, and demo video link.
