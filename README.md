@@ -12,7 +12,3 @@
 - [`midterm/`](midterm/): Midterm group project information.
 - [`final-project/`](final-project/): Final project documentation, notebook, and test images.
 
-## Project Links
-
-- **Midterm Group Project:** [Add repository link](#)
-- **Final Project Demo Video:** [Add video link or file path](#)
